@@ -1,0 +1,327 @@
+{
+  "books": [
+    {
+      "id": "b1",
+      "title": "Autumn Whispers & Warm Tea",
+      "author": "Evelyn Sterling",
+      "category": "Romance",
+      "price": 12.99,
+      "rating": 4.8,
+      "condition": "Used",
+      "description": "A heart-warming tale of a cozy bookshop owner in a small rainy town who finds letters hidden inside vintage novels. Perfect for reading by the fireplace.",
+      "image": "/images/image5.png",
+      "exchangeAvailable": true,
+      "exchangePreference": "Fiction, Thriller",
+      "seller": {
+        "id": "u2",
+        "name": "Clara Bennett",
+        "email": "clara@bookworm.com",
+        "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100",
+        "rating": 4.9
+      },
+      "reviews": [
+        {
+          "id": "r1",
+          "user": "BookLover99",
+          "rating": 5,
+          "comment": "Pure magic. This book felt like a warm hug on a cold day!"
+        },
+        {
+          "id": "r2",
+          "user": "NovelNook",
+          "rating": 4,
+          "comment": "Super sweet romance with beautiful descriptions of books and pastries."
+        }
+      ],
+      "createdAt": "2026-05-24T16:42:46.602Z"
+    },
+    {
+      "id": "b2",
+      "title": "A Crimson Journal",
+      "author": "Arthur Conan Doyle",
+      "category": "Fiction",
+      "price": 8.5,
+      "rating": 4.5,
+      "condition": "New",
+      "description": "A deluxe edition of vintage mystery stories featuring beautiful canvas cover art and detailed notes on the margins. A beautiful addition to any bookshelf.",
+      "image": "/images/image3.png",
+      "exchangeAvailable": true,
+      "exchangePreference": "Academic, History",
+      "seller": {
+        "id": "u3",
+        "name": "Julian Brooks",
+        "email": "julian@bookworm.com",
+        "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100",
+        "rating": 4.7
+      },
+      "reviews": [
+        {
+          "id": "r3",
+          "user": "MysteryFanatic",
+          "rating": 5,
+          "comment": "The binding is stunning and the stories are classics. Loved it!"
+        }
+      ],
+      "createdAt": "2026-05-21T16:42:46.603Z"
+    },
+    {
+      "id": "b3",
+      "title": "The Book Club Companion",
+      "author": "Florence Hughes",
+      "category": "Self-help",
+      "price": 15,
+      "rating": 4.6,
+      "condition": "Used",
+      "description": "An interactive planner designed for reading clubs, containing discussion starters, journal entry pages, and templates to keep track of shared readings.",
+      "image": "/images/image2.png",
+      "exchangeAvailable": false,
+      "seller": {
+        "id": "u4",
+        "name": "Eleanor Vance",
+        "email": "eleanor@bookworm.com",
+        "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100",
+        "rating": 4.8
+      },
+      "reviews": [],
+      "createdAt": "2026-05-25T16:42:46.603Z"
+    },
+    {
+      "id": "b4",
+      "title": "Algorithms of Tomorrow",
+      "author": "Dr. Ryan Patel",
+      "category": "Technology",
+      "price": 45,
+      "rating": 4.9,
+      "condition": "New",
+      "description": "A modern guide to deep learning, algorithmic trading systems, and computer vision architectures, written for students and software professionals alike.",
+      "image": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=500",
+      "exchangeAvailable": true,
+      "exchangePreference": "Technology, Self-help",
+      "seller": {
+        "id": "u5",
+        "name": "Marcus Dev",
+        "email": "marcus@bookworm.com",
+        "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100",
+        "rating": 4.5
+      },
+      "reviews": [
+        {
+          "id": "r4",
+          "user": "TechGuru",
+          "rating": 5,
+          "comment": "Exceptionally clear explanations. Best machine learning reference out there."
+        }
+      ],
+      "createdAt": "2026-05-26T16:42:46.603Z"
+    },
+    {
+      "id": "b5",
+      "title": "Shadows in the library",
+      "author": "H. P. Craft",
+      "category": "Thriller",
+      "price": 9.99,
+      "rating": 4.2,
+      "condition": "Used",
+      "description": "A gothic mystery set in a prestigious university where old, cursed texts start disappearing and the student research assistants are the primary suspects.",
+      "image": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=500",
+      "exchangeAvailable": true,
+      "exchangePreference": "Fantasy, Romance",
+      "seller": {
+        "id": "u2",
+        "name": "Clara Bennett",
+        "email": "clara@bookworm.com",
+        "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100",
+        "rating": 4.9
+      },
+      "reviews": [],
+      "createdAt": "2026-05-16T16:42:46.603Z"
+    },
+    {
+      "id": "b6",
+      "title": "The Chronicles of Eldoria",
+      "author": "J.R. Silverwood",
+      "category": "Fantasy",
+      "price": 18.5,
+      "rating": 4.7,
+      "condition": "New",
+      "description": "An epic adventure across floating islands and hidden valleys where ancient magic is rediscovered by a young librarian apprentice.",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500",
+      "exchangeAvailable": false,
+      "seller": {
+        "id": "u3",
+        "name": "Julian Brooks",
+        "email": "julian@bookworm.com",
+        "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100",
+        "rating": 4.7
+      },
+      "reviews": [],
+      "createdAt": "2026-05-22T16:42:46.603Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "name": "Admin User",
+      "email": "admin@bookworm.com",
+      "password": "password123",
+      "role": "admin",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100",
+      "balance": 150,
+      "wishlist": [
+        "b1",
+        "b4"
+      ],
+      "readingTracker": {
+        "bookId": "b1",
+        "currentPage": 45,
+        "totalPages": 320,
+        "status": "Reading"
+      },
+      "purchaseHistory": [],
+      "savedCollections": [
+        "c1"
+      ]
+    },
+    {
+      "id": "u2",
+      "name": "Clara Bennett",
+      "email": "clara@bookworm.com",
+      "password": "password123",
+      "role": "user",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100",
+      "balance": 45.5,
+      "wishlist": [
+        "b2"
+      ],
+      "readingTracker": {
+        "bookId": "b3",
+        "currentPage": 210,
+        "totalPages": 240,
+        "status": "Reading"
+      },
+      "purchaseHistory": [
+        "b6"
+      ],
+      "savedCollections": []
+    },
+    {
+      "id": "u3",
+      "name": "Julian Brooks",
+      "email": "julian@bookworm.com",
+      "password": "password123",
+      "role": "user",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100",
+      "balance": 80,
+      "wishlist": [],
+      "readingTracker": null,
+      "purchaseHistory": [],
+      "savedCollections": []
+    }
+  ],
+  "exchanges": [
+    {
+      "id": "e1",
+      "senderBook": {
+        "id": "b2",
+        "title": "A Crimson Journal",
+        "author": "Arthur Conan Doyle",
+        "image": "/images/image3.png",
+        "owner": {
+          "id": "u3",
+          "name": "Julian Brooks"
+        }
+      },
+      "receiverBook": {
+        "id": "b1",
+        "title": "Autumn Whispers & Warm Tea",
+        "author": "Evelyn Sterling",
+        "image": "/images/image5.png",
+        "owner": {
+          "id": "u2",
+          "name": "Clara Bennett"
+        }
+      },
+      "senderId": "u3",
+      "receiverId": "u2",
+      "status": "Pending",
+      "createdAt": "2026-05-25T16:42:46.603Z"
+    }
+  ],
+  "communityPosts": [
+    {
+      "id": "p1",
+      "user": {
+        "id": "u2",
+        "name": "Clara Bennett",
+        "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100"
+      },
+      "type": "recommendation",
+      "title": "Cozy Books for Rainy Sunday Afternoons",
+      "content": "Here is my ultimate list of cozy books. If you love warm tea, rain tapping against the window, and slow-burn mysteries, you'll love these selections! I recently uploaded 'Autumn Whispers' if anyone wants to buy or exchange it.",
+      "likes": 12,
+      "bookDetails": {
+        "id": "b1",
+        "title": "Autumn Whispers & Warm Tea"
+      },
+      "comments": [
+        {
+          "id": "c1",
+          "user": "Julian Brooks",
+          "text": "This list looks amazing, sending you an exchange request for Autumn Whispers!"
+        }
+      ],
+      "createdAt": "2026-05-23T16:42:46.603Z",
+      "bannerImage": "/images/image1.png"
+    },
+    {
+      "id": "p2",
+      "user": {
+        "id": "u3",
+        "name": "Julian Brooks",
+        "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100"
+      },
+      "type": "collection",
+      "title": "Borcelle Readers Pick - June 2026",
+      "content": "Our reading group just decided on our picks for next month. Check out the collection and join our weekly chat sessions on Friday evenings!",
+      "likes": 8,
+      "comments": [],
+      "createdAt": "2026-05-20T16:42:46.603Z",
+      "bannerImage": "/images/image4.jpg"
+    }
+  ],
+  "chats": [
+    {
+      "id": "chat_u2_u3_b1",
+      "bookId": "b1",
+      "bookTitle": "Autumn Whispers & Warm Tea",
+      "buyerId": "u3",
+      "buyerName": "Julian Brooks",
+      "sellerId": "u2",
+      "sellerName": "Clara Bennett",
+      "messages": [
+        {
+          "senderId": "u3",
+          "text": "Hi Clara! I am interested in exchanging your book 'Autumn Whispers'. I have 'A Crimson Journal' available for swap.",
+          "timestamp": "2026-05-25T16:12:46.603Z"
+        },
+        {
+          "senderId": "u2",
+          "text": "Hi Julian! That sounds like a wonderful trade. Let me look at the exchange page and approve it.",
+          "timestamp": "2026-05-25T16:22:46.603Z"
+        }
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep1",
+      "reporter": "Clara Bennett",
+      "type": "spam",
+      "reason": "Listing offers fake textbook downloads.",
+      "targetId": "b4",
+      "targetTitle": "Algorithms of Tomorrow",
+      "status": "Open",
+      "createdAt": "2026-05-26T04:42:46.603Z"
+    }
+  ]
+}
